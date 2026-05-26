@@ -1,0 +1,12 @@
+{
+  "name": "port-scanner-demo-server",
+  "version": "1.0.0",
+  "description": "Demo server with HTTP, TCP echo, and SMTP services for port scanner demonstration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

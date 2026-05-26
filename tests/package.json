@@ -1,0 +1,9 @@
+{
+  "name": "port-scanner-tests",
+  "version": "1.0.0",
+  "description": "Tests for port scanner with service fingerprinting",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "dependencies": {}
+}

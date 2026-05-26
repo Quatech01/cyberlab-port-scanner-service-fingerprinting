@@ -1,0 +1,10 @@
+{
+  "name": "port-scanner-service-fingerprinting",
+  "version": "1.0.0",
+  "description": "TCP port scanner with service fingerprinting via banner analysis",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
